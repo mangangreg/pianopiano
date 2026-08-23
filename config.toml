@@ -1,0 +1,59 @@
+# Site-wide configuration.
+# Everything language-specific lives here so the framework can be pointed at
+# another language without touching templates or code.
+
+[site]
+title = "pianopiano"
+wordmark = "🎹🎹 pianopiano"
+tagline = "A companion site for learning Italian"
+# Base path the site is served from. "" for a user/custom-domain site,
+# "/reponame" for a GitHub Pages project site.
+base_url = ""
+
+[language]
+target = "Italian"
+target_code = "it"
+target_adjective = "Italian"
+source = "English"
+source_code = "en"
+
+# Labels used in table headers and chips. Renaming a language means renaming
+# these, not editing templates.
+[labels]
+target_column = "Italian"
+source_column = "English"
+phonetic_column = "Say it"
+register_column = "Register"
+notes_column = "Notes"
+
+# Register values allowed in vocab CSVs, and how they render.
+[registers.fam]
+label = "fam."
+title = "Familiar — used with friends, family, peers"
+style = "familiar"
+
+[registers.form]
+label = "form."
+title = "Formal — used with strangers, officials, elders"
+style = "formal"
+
+[registers.neutral]
+label = "neutral"
+title = "Neutral — safe in either register"
+style = "neutral"
+
+# Top-level navigation. `builder` names the generator that produces the tab.
+[[nav]]
+slug = "vocab"
+title = "Vocab"
+builder = "vocab"
+
+[[nav]]
+slug = "grammar"
+title = "Grammar"
+builder = "grammar"
+
+[[nav]]
+slug = "flashcards"
+title = "Flashcards"
+builder = "flashcards"

@@ -1,0 +1,5 @@
+{% set labels_by_kind = {'note': 'Note', 'warn': 'Watch out', 'pattern': 'Pattern', 'aside': 'Aside'} %}
+<div class="box {{ kind }}">
+  <p class="lab">{{ label or labels_by_kind.get(kind, 'Note') }}</p>
+  {{ body }}
+</div>

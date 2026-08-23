@@ -1,0 +1,8 @@
+{% if page.headings %}
+<p class="sec-label">In this chapter</p>
+<ul class="sub">
+  {% for heading in page.headings %}
+  <li><a href="#{{ heading.id }}">{{ heading.number }} {{ heading.text }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}

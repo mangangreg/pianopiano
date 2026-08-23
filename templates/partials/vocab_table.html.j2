@@ -1,0 +1,43 @@
+{#
+  A vocab table for one group. Optional columns disappear entirely when no row
+  in the group uses them, so a section without phonetics doesn't show an empty
+  column.
+#}
+{% set show_phonetic = entries | map(attribute='phonetic') | select | list | length > 0 %}
+{% set show_register = entries | map(attribute='register') | select | list | length > 0 %}
+{% set show_notes = entries | map(attribute='notes') | select | list | length > 0 %}
+<div class="table-scroll">
+<table class="vocab">
+  <thead>
+    <tr>
+      <th scope="col">{{ labels.target_column }}</th>
+      {% if show_phonetic %}<th scope="col">{{ labels.phonetic_column }}</th>{% endif %}
+      <th scope="col">{{ labels.source_column }}</th>
+      {% if show_register %}<th scope="col">{{ labels.register_column }}</th>{% endif %}
+      {% if show_notes %}<th scope="col">{{ labels.notes_column }}</th>{% endif %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for entry in entries %}
+    <tr id="{{ entry.slug }}">
+      <td>
+        <span class="it">{{ entry.target }}</span>
+        {% if entry.pos %}<span class="pos">{{ entry.pos }}</span>{% endif %}
+      </td>
+      {% if show_phonetic %}<td class="say">{{ entry.phonetic }}</td>{% endif %}
+      <td class="en">
+        {{ entry.source }}
+        {% if entry.literal %}<span class="lit">lit. {{ entry.literal }}</span>{% endif %}
+      </td>
+      {% if show_register %}
+      <td>
+        {% set reg = register_of(entry.register) %}
+        {% if reg %}<span class="reg {{ reg.style }}" title="{{ reg.title }}">{{ reg.label }}</span>{% endif %}
+      </td>
+      {% endif %}
+      {% if show_notes %}<td class="nt">{{ entry.notes | md }}</td>{% endif %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>

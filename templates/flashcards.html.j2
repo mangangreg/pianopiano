@@ -1,0 +1,16 @@
+{% extends "base.html.j2" %}
+{% block title %}Flashcards · {{ site.title }}{% endblock %}
+
+{% block sidebar %}{% endblock %}
+
+{% block main %}
+  <p class="chap">{{ site.title }}</p>
+  <h1>Flashcards</h1>
+  <p class="lede">Not built yet. When it lands it will draw on the same vocab
+    files the reference pages use — no separate deck to maintain.</p>
+  <div class="box">
+    <p class="lab">Planned</p>
+    <p>Review scheduling with <a href="https://github.com/open-spaced-repetition/py-fsrs">FSRS</a>,
+    with state kept in the browser so the site stays static.</p>
+  </div>
+{% endblock %}

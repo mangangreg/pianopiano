@@ -1,0 +1,9 @@
+{# Numbered chapter list used in the sidebar of every vocab/grammar page. #}
+<p class="sec-label">Contents</p>
+<ol class="chapters">
+  {% for item in pages %}
+  <li>
+    <a href="{{ url(item.url) }}"{% if page is defined and page and page.slug == item.slug %} class="on" aria-current="page"{% endif %}>{{ item.title }}</a>
+  </li>
+  {% endfor %}
+</ol>

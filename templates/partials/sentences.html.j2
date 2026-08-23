@@ -1,0 +1,9 @@
+<ul class="ex-list">
+  {% for sentence in sentences %}
+  <li>
+    <b>{{ sentence.target }}</b>
+    <span>{{ sentence.source }}{% if sentence.literal %} — lit. {{ sentence.literal }}{% endif %}</span>
+    {% if sentence.notes %}<span class="nt">{{ sentence.notes | md }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,33 @@
+italian,english,group,literal,phonetic,pos,register,notes,tags
+io,I,subject-pronouns,,EE-oh,pron.,,Italian usually drops subject pronouns; *io* is added only for emphasis or contrast.,essential
+tu,you (informal),subject-pronouns,,TOO,pron.,fam,"Singular 'you' for friends, family, children, and peers.",essential
+lui,he / him,subject-pronouns,,LOO-ee,pron.,,"Refers to a male person; also used for emphasis, e.g. *lui sì*.",
+lei,she / her,subject-pronouns,,LEH-ee,pron.,,Lowercase *lei* means 'she'; do not confuse with capitalized *Lei*.,
+Lei,you (formal),subject-pronouns,,LEH-ee,pron.,form,"Capitalized formal 'you', used with strangers, elders, and officials.",essential
+noi,we / us,subject-pronouns,,NOY,pron.,,,
+voi,you (plural),subject-pronouns,,VOY,pron.,neutral,Addresses more than one person; works whether the group is close or formal.,
+loro,they / them,subject-pronouns,,LOH-roh,pron.,,,
+madre,mother,family,,MAH-dreh,n.f.,neutral,The standard word for mother; more formal-sounding than *mamma*.,
+padre,father,family,,PAH-dreh,n.m.,neutral,The standard word for father; more formal-sounding than *papà*.,
+mamma,mom,family,,MAHM-mah,n.f.,fam,"The everyday, affectionate word for mom, used constantly in speech.",essential
+papà,dad,family,,pah-PAH,n.m.,fam,"The everyday, affectionate word for dad; stress falls on the last syllable.",essential
+sorella,sister,family,,soh-REL-lah,n.f.,,,
+fratello,brother,family,,frah-TEL-loh,n.m.,,,
+figlio,son,family,,FEEL-yoh,n.m.,,Plural *figli* can mean both 'sons' and 'children' of mixed gender.,
+figlia,daughter,family,,FEEL-yah,n.f.,,,
+uomo,man,people,,WOH-moh,n.m.,,Plural is irregular: *uomini*.,
+donna,woman,people,,DOHN-nah,n.f.,,,
+ragazzo,boy / young man,people,,rah-GAHT-tsoh,n.m.,,Also used informally to mean 'boyfriend'.,essential
+ragazza,girl / young woman,people,,rah-GAHT-tsah,n.f.,,Also used informally to mean 'girlfriend'.,essential
+bambino,child / little boy,people,,bahm-BEE-noh,n.m.,,Used generically for 'child' as well as specifically for a young boy.,
+amico,friend (male),people,,ah-MEE-koh,n.m.,,Plural *amici* covers a mixed-gender group of friends.,essential
+amica,friend (female),people,,ah-MEE-kah,n.f.,,,
+gente,people,people,,JEN-teh,n.f.,,"Grammatically singular, even though it means 'people': *la gente è simpatica*.",essential
+alto,tall,describing,,AHL-toh,adj.,,"Agrees with the noun: *alto*, *alta*, *alti*, *alte*.",
+basso,short,describing,,BAHS-soh,adj.,,"Agrees with the noun, same pattern as *alto*.",
+giovane,young,describing,,JOH-vah-neh,adj.,,Same form for masculine and feminine singular; only the plural changes.,
+vecchio,old,describing,,VEK-kyoh,adj.,,Used for people and things alike; agrees like *alto*.,
+simpatico,nice / likeable,describing,,seem-PAH-tee-koh,adj.,,Feminine is *simpatica*; the plurals are *simpatici* and *simpatiche*.,essential
+stanco,tired,describing,,STAHN-koh,adj.,,Feminine *stanca*; pairs naturally with *essere*.,
+italiano,Italian,describing,,ee-tah-LYAH-noh,adj.,,"Nationality adjectives are lowercase in Italian, unlike in English.",essential
+inglese,English,describing,,een-GLEH-zeh,adj.,,"Same form for masculine and feminine singular, like *giovane*.",

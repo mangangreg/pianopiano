@@ -1,0 +1,25 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ page.title }} · {{ site.title }}{% endblock %}
+{% block description %}{{ page.summary or site.tagline }}{% endblock %}
+
+{% block sidebar %}
+  {% with pages = articles %}{% include "partials/contents_nav.html.j2" %}{% endwith %}
+  {% include "partials/page_toc.html.j2" %}
+{% endblock %}
+
+{% block main %}
+  <p class="chap">Grammar {{ page.number_label }}</p>
+  <h1>{{ page.title }}{% if page.title_target %} <span>{{ page.title_target }}</span>{% endif %}</h1>
+  {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+
+  {% if page.objectives %}
+  <div class="obj">
+    <p>In this article</p>
+    <ul>
+      {% for objective in page.objectives %}<li>{{ objective }}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {{ page.body_html }}
+{% endblock %}

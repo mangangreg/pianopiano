@@ -1,0 +1,25 @@
+italian,english,group,literal,phonetic,pos,register,notes,tags
+ciao,hi / bye,hellos,,CHOW,interj.,fam,"Informal for both *hello* and *goodbye*; use only with friends, family, or peers.",essential
+salve,hello,hellos,,SAHL-veh,interj.,neutral,"A polite, all-purpose greeting for any time of day; safer than *ciao* with strangers.",
+buongiorno,good morning,hellos,,bwon-JOR-no,interj.,neutral,Used from morning until mid-afternoon; also works as a formal goodbye.,essential|time-of-day
+buonasera,good evening,hellos,,bwoh-nah-SEH-rah,interj.,neutral,"Used from late afternoon onward, both to greet and to take leave.",essential|time-of-day
+buonanotte,good night,goodbyes,,bwoh-nah-NOHT-teh,interj.,neutral,Only for parting at night or before bed; never used as a greeting on arrival.,time-of-day
+arrivederci,goodbye,goodbyes,until we see each other again,ah-ree-veh-DEHR-chee,interj.,form,"Standard formal goodbye, suited to shops, offices, and people you address as *Lei*.",essential|fixed-expression
+a presto,see you soon,goodbyes,until soon,ah PREHS-toh,phr.,neutral,Upbeat goodbye used when you expect to meet again soon.,fixed-expression
+a domani,see you tomorrow,goodbyes,until tomorrow,ah doh-MAH-nee,phr.,neutral,Goodbye said when you'll see the person again the next day.,fixed-expression
+a dopo,see you later,goodbyes,until later,ah DOH-poh,phr.,neutral,Goodbye used when you'll see the person again later the same day.,fixed-expression
+ci vediamo,see you,goodbyes,we see each other,chee veh-DYAH-moh,phr.,fam,"Friendly way to say *see you*; often paired with a time, e.g. *ci vediamo domani*.",fixed-expression
+come stai,how are you,how-are-you,how do you stand,KOH-meh STAH-ee,phr.,fam,Informal question for someone you'd address as *tu*.,essential
+come sta,how are you,how-are-you,how do you stand,KOH-meh stah,phr.,form,Formal question for someone you'd address as *Lei*.,essential
+come va,how's it going,how-are-you,how goes it,KOH-meh vah,phr.,neutral,"Casual but works with nearly everyone, from friends to shopkeepers.",
+bene,well,how-are-you,,BEH-neh,adv.,neutral,"Standard positive reply to *come stai* or *come va*; note it pairs with *stare*, not *essere*.",essential
+così così,so-so,how-are-you,,koh-ZEE koh-ZEE,adv.,neutral,Neutral-to-negative reply meaning things are just okay.,
+piacere,nice to meet you,introductions,,pya-CHEH-reh,n.m.,neutral,"Said when meeting someone for the first time, often while shaking hands.",essential|fixed-expression
+come ti chiami,what's your name,introductions,what do you call yourself,KOH-meh tee KYAH-mee,phr.,fam,"Informal way to ask someone's name, for people you'd call *tu*.",essential
+come si chiama,what's your name,introductions,what do you call yourself,KOH-meh see KYAH-mah,phr.,form,"Formal way to ask someone's name, for people you'd call *Lei*.",
+mi chiamo,my name is,introductions,I call myself,mee KYAH-moh,v.,neutral,"Standard way to state your own name; the verb is reflexive, *chiamarsi*.",essential
+per favore,please,politeness,for a favor,pehr fah-VOH-reh,phr.,neutral,Added to a request to make it polite; often placed at the end of the sentence.,essential
+grazie,thank you,politeness,,GRAH-tsyeh,interj.,neutral,Thank you; add *mille* (*grazie mille*) for extra emphasis.,essential
+prego,you're welcome,politeness,I beg / I pray,PREH-goh,interj.,neutral,"Reply to *grazie*, or used to invite someone to go ahead, e.g. through a door.",essential|fixed-expression
+scusi,excuse me,politeness,,SKOO-zee,v.,form,"Formal *excuse me*, for getting a stranger's attention or apologizing politely.",
+scusa,excuse me / sorry,politeness,,SKOO-zah,v.,fam,"Informal *excuse me* or *sorry*, for friends, family, or peers.",

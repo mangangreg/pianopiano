@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ lang.source_code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url('/static/css/site.css') }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="hrow">
+    <a class="mark" href="{{ url('/') }}">{{ site.wordmark }}</a>
+    <nav class="tabs" aria-label="Sections">
+      {% for item in nav %}
+      <a href="{{ url(item.url) }}"{% if current == item.slug %} class="on" aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+    <div class="search" role="search">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search vocabulary" autocomplete="off"
+             aria-label="Search vocabulary" data-index="{{ url('/search-index.json') }}">
+      <div id="results" class="results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside>{% block sidebar %}{% endblock %}</aside>
+  <main id="main">{% block main %}{% endblock %}</main>
+</div>
+
+<footer>{{ site.title }} · {{ site.tagline }}</footer>
+<script src="{{ url('/static/js/search.js') }}" defer></script>
+</body>
+</html>

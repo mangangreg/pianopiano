@@ -1,0 +1,36 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ page.title }} · {{ site.title }}{% endblock %}
+{% block description %}{{ page.summary or site.tagline }}{% endblock %}
+
+{% block sidebar %}
+  {% with pages = chapters %}{% include "partials/contents_nav.html.j2" %}{% endwith %}
+  {% include "partials/page_toc.html.j2" %}
+{% endblock %}
+
+{% block main %}
+  <p class="chap">Chapter {{ page.number_label }} · {{ nav[0].title }}</p>
+  <h1>{{ page.title }}{% if page.title_target %} <span>{{ page.title_target }}</span>{% endif %}</h1>
+  {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+
+  {% if page.objectives %}
+  <div class="obj">
+    <p>In this chapter</p>
+    <ul>
+      {% for objective in page.objectives %}<li>{{ objective }}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {{ page.body_html }}
+
+  {% set next_page = chapters[page.number] if chapters | length > page.number else none %}
+  {% set prev_page = chapters[page.number - 2] if page.number > 1 else none %}
+  <div class="pager">
+    {% if prev_page %}
+    <a href="{{ url(prev_page.url) }}"><small>Previous</small>← {{ prev_page.number_label }} · {{ prev_page.title }}</a>
+    {% else %}<span></span>{% endif %}
+    {% if next_page %}
+    <a href="{{ url(next_page.url) }}" class="next"><small>Next chapter</small>{{ next_page.number_label }} · {{ next_page.title }} →</a>
+    {% else %}<span></span>{% endif %}
+  </div>
+{% endblock %}

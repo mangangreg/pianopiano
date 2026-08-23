@@ -1,0 +1,45 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ site.title }} · {{ site.tagline }}{% endblock %}
+
+{% block sidebar %}{% endblock %}
+
+{% block main %}
+  <div class="home">
+    <h1 class="home-title">{{ site.wordmark }}</h1>
+    <p class="lede">{{ site.tagline }}. A reference for everything learned so far —
+      vocabulary grouped by use, grammar written out longhand.</p>
+    <p class="motto">Piano piano si va lontano.<span>Little by little, one goes far</span></p>
+
+    <ol class="toc-list">
+      {% for item in chapters %}
+      <li>
+        <a href="{{ url(item.url) }}">
+          <b>{{ item.number_label }}</b>
+          <span>
+            <strong>{{ item.title }}{% if item.title_target %} <i>{{ item.title_target }}</i>{% endif %}</strong>
+            {% if item.summary %}<small>{{ item.summary }}</small>{% endif %}
+          </span>
+          {% if item.entries %}<em>{{ item.entries | length }} words</em>{% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+
+    {% if articles %}
+    <p class="sec-label" style="margin-top:34px">Grammar</p>
+    <ol class="toc-list">
+      {% for item in articles %}
+      <li>
+        <a href="{{ url(item.url) }}">
+          <b>{{ item.number_label }}</b>
+          <span>
+            <strong>{{ item.title }}</strong>
+            {% if item.summary %}<small>{{ item.summary }}</small>{% endif %}
+          </span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </div>
+{% endblock %}
